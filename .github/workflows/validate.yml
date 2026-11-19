@@ -39,6 +39,8 @@ jobs:
           assert.ok(css.includes('data-student-view="home"'),'Home must be student-only');
           console.log('PASS: student-only home, no teacher/gallery menu and downloadable full PNG report.');
           NODE
+      - name: Check rewritten question scoring
+        run: node tests/scoring.cjs
       - name: Run site integrity checks
         shell: bash
         run: |

@@ -32,3 +32,18 @@ body[data-student-view="result"] .section-columns{grid-template-columns:repeat(2
   body[data-student-view="result"] .result-layout{display:flex!important;flex-direction:column}
   .student-report-disclaimer{color:#414962}
 }
+/* Keep long choices and navigation inside narrow phones. */
+.quiz-card,.quest-top>div,.answer-scenario button span{min-width:0}
+.question,.answer-scenario button span{overflow-wrap:anywhere}
+.answer-scale button{min-height:78px}
+.progress-top{gap:6px;flex-wrap:wrap}
+@media(max-width:550px){
+  .quiz-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .quiz-controls .progress-label{grid-column:1/-1;grid-row:1;text-align:center}
+  .quiz-controls .btn{padding:12px 8px;min-height:46px}
+  .answer-scale button .word{font-size:12px;line-height:1.5}
+  .answer-scenario button{font-size:16px;gap:10px}
+  .chapter-dots{margin-bottom:24px}
+}
+
+@media(max-width:550px){.topbar{position:static}}

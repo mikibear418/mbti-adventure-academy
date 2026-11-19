@@ -41,27 +41,43 @@ jobs:
           node --check assets/student-mode.js
           node <<'NODE'
           const fs=require('node:fs');
-          const p='index.html'; let html=fs.readFileSync(p,'utf8');
-          const snippet='<link rel="stylesheet" href="./assets/gender-cards.css">\n<script defer src="./assets/gender-cards.js"></script>\n<link rel="stylesheet" href="./assets/student-mode.css">\n<script defer src="./assets/student-mode.js"></script>\n';
-          if(!html.includes('</body>'))throw Error('Cannot find HTML closing body tag');
-          if(html.includes('gender-cards.js'))throw Error('Role-card script was already injected into source');
-          const nav=/<nav class="nav">[\s\S]*?<\/nav>/;
-          if(!nav.test(html))throw Error('Could not locate student navigation');
-          html=html.replace(nav,'<nav class="nav"><button onclick="startQuiz()">開始測驗</button></nav>');
-          const homeExtra='${gallerySection(8)}${teacherSummary()}';
-          if(!html.includes(homeExtra))throw Error('Could not locate educator/gallery section in home');
-          html=html.replace(homeExtra,'');
-          fs.writeFileSync(p,html.replace('</body>',snippet+'</body>'));
-          console.log('Gender-card add-on inserted while retaining the 80 original questions.');
+          const html=fs.readFileSync('index.html','utf8');
+          for(const file of ['gender-cards.js','gender-cards.css','student-mode.js','student-mode.css'])
+            if(!html.includes('./assets/'+file))throw Error('Missing student asset: '+file);
+          if(html.includes('function pageTeacher('))throw Error('Educator page must not be shipped');
+          console.log('Student source includes role-card artwork and report downloads.');
           NODE
+      - name: Check scoring compatibility
+        run: node tests/scoring.cjs
+      - name: Set up Node for browser checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1
+          npx playwright install --with-deps chromium
+      - name: Check mobile layouts, character choices and downloads
+        run: node tests/browser.cjs
+      - name: Save browser verification images
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-verification
+          path: test-results/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Stage student website
+        run: |
+          mkdir -p _site
+          cp index.html poster.html _site/
+          cp -r assets _site/assets
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4

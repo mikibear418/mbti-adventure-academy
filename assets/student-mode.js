@@ -130,7 +130,7 @@ async function downloadFullRoleReport(){
   y+=59;ctx.fillStyle='#e5eafa';ctx.font='25px sans-serif';
   ctx.fillText(ends[0],118,y);ctx.textAlign='right';ctx.fillText(ends[1],982,y);ctx.textAlign='left';
   ctx.fillStyle='#596481';rounded(ctx,340,y-20,408,24,12);ctx.fill();
-  const x=340+408*(score+40)/80;
+  const x=340+408*(40-score)/80;
   ctx.fillStyle='#eed396';ctx.beginPath();ctx.arc(Math.max(350,Math.min(738,x)),y-8,15,0,2*Math.PI);ctx.fill();
  }
  ctx.textAlign='center';ctx.font='21px sans-serif';ctx.fillStyle='#bac8e1';

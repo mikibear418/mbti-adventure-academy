@@ -1,0 +1,506 @@
+[
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 0
+  },
+  {
+    "axis": "EI",
+    "kind": "challenge",
+    "chapter": 0,
+    "letters": [
+      "E",
+      "I"
+    ]
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 0
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 0
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 0
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 0
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 0
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 0
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 1
+  },
+  {
+    "axis": "SN",
+    "kind": "challenge",
+    "chapter": 1,
+    "letters": [
+      "S",
+      "N"
+    ]
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 1
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 1
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 1
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 1
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 1
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 1
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 2
+  },
+  {
+    "axis": "TF",
+    "kind": "challenge",
+    "chapter": 2,
+    "letters": [
+      "T",
+      "F"
+    ]
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 2
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 2
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 2
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 2
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 2
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 2
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 3
+  },
+  {
+    "axis": "JP",
+    "kind": "challenge",
+    "chapter": 3,
+    "letters": [
+      "J",
+      "P"
+    ]
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 3
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 3
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 3
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 3
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 3
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 3
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 4
+  },
+  {
+    "axis": "EI",
+    "kind": "challenge",
+    "chapter": 4,
+    "letters": [
+      "E",
+      "I"
+    ]
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 4
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 4
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 4
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 4
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 4
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 4
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 5
+  },
+  {
+    "axis": "SN",
+    "kind": "challenge",
+    "chapter": 5,
+    "letters": [
+      "S",
+      "N"
+    ]
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 5
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 5
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 5
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 5
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 5
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 5
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 6
+  },
+  {
+    "axis": "TF",
+    "kind": "challenge",
+    "chapter": 6,
+    "letters": [
+      "T",
+      "F"
+    ]
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 6
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 6
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 6
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 6
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 6
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 6
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 7
+  },
+  {
+    "axis": "JP",
+    "kind": "challenge",
+    "chapter": 7,
+    "letters": [
+      "J",
+      "P"
+    ]
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 7
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 7
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 7
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 7
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 7
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 7
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 8
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 8
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 8
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 8
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 8
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 8
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 8
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 8
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "S",
+    "chapter": 9
+  },
+  {
+    "axis": "SN",
+    "kind": "scale",
+    "pol": "N",
+    "chapter": 9
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "T",
+    "chapter": 9
+  },
+  {
+    "axis": "TF",
+    "kind": "scale",
+    "pol": "F",
+    "chapter": 9
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "J",
+    "chapter": 9
+  },
+  {
+    "axis": "JP",
+    "kind": "scale",
+    "pol": "P",
+    "chapter": 9
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "E",
+    "chapter": 9
+  },
+  {
+    "axis": "EI",
+    "kind": "scale",
+    "pol": "I",
+    "chapter": 9
+  }
+]
